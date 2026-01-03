@@ -1,5 +1,10 @@
 This page should help describe what each setting in the Randomizer does...
 
+# Seed
+
+The seed is the basis of all the randomization in the game, and is simply a number.  If two players were to use the same seed and settings, they *should* experience the same game with all the items in the same locations.  If no seed is entered, a random seed will be chosen for you.  The seed can be checked on the menu screen during gameplay.
+
+
 # Spell Lessons
 These settings are related to the "spell lessons" you take before doing the challenge level for each spell, where you hit arrow keys in time with your wand moving around the spell shape.
 
